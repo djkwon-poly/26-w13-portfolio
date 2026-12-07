@@ -9,7 +9,7 @@
 
 ## 배포 링크
 
-- GitHub Pages 배포 URL: 
+- GitHub Pages 배포 URL: [https://djkwon-poly.github.io/26-w13-portfolio/](https://djkwon-poly.github.io/26-w13-portfolio/)
 
 ## Modern Web Guidance 활용
 
@@ -18,7 +18,7 @@
 
 ## 결과물 점검 결과
 
-4~12주차 작업물 11개의 스크린샷을 모두 추가했습니다. 배포 URL과 개인 저장소 URL은 아직 입력되지 않아 링크를 확인하지 못했습니다.
+4~12주차 작업물 11개의 스크린샷을 모두 추가했습니다. 각 작업물의 배포 URL과 개인 저장소 URL은 아직 입력되지 않아 프로젝트 링크를 확인하지 못했습니다.
 
 ## 한 학기 회고
 
